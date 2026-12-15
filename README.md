@@ -7,7 +7,7 @@ PyTorch implementation and pretrained models for the method DEO, from the paper 
   <p></p>
 </div>
 
-Authors: [Filip Wolf](https://www.vicos.si/people/#), [Blaž Rolih](https://www.vicos.si/people/blaz_rolih/), [Luka Čehovin Zajc.](https://www.vicos.si/people/luka_cehovin_zajc/)
+Authors: [Filip Wolf](https://www.vicos.si/people/filip_wolf), [Blaž Rolih](https://www.vicos.si/people/blaz_rolih/), [Luka Čehovin Zajc.](https://www.vicos.si/people/luka_cehovin_zajc/)
 
 [[`Paper`](https://arxiv.org/abs/2602.19863)] [[`Project Page`](https://wolfilip.github.io/DEO/)] [[`BibTeX`](#citing-deo)]
 
